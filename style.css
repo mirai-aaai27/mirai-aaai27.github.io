@@ -160,3 +160,4 @@ font[style] { background: none !important; box-shadow: none !important; }
 @media (max-width: 720px) { .topics { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
 #call .card + .card { margin-top: 20px; }
 .deadline { margin: 0 0 8px; color: var(--crimson); }
+.hl { color: var(--crimson); }
