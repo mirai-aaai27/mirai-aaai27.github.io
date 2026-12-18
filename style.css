@@ -155,8 +155,8 @@ font[style] { background: none !important; box-shadow: none !important; }
 .fmt { margin: 0; padding-left: 20px; }
 .fmt li { margin: 0 0 8px; }
 .fmt li:last-child { margin-bottom: 0; }
-.topics { columns: 2; column-gap: 40px; margin: 0; padding-left: 20px; }
+.topics { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(8, auto); grid-auto-flow: column; column-gap: 48px; margin: 0; padding-left: 20px; }
 .topics li { break-inside: avoid; margin: 0 0 8px; }
-@media (max-width: 720px) { .topics { columns: 1; } }
+@media (max-width: 720px) { .topics { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
 #call .card + .card { margin-top: 20px; }
 .deadline { margin: 0 0 8px; color: var(--crimson); }
